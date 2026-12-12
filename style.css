@@ -1,0 +1,157 @@
+/* Okkoma elements wala default space ain karanawa */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* menu click karama smooth scroll wenawa */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* ---------- Menu ---------- */
+.navbar {
+  display: flex;                  /* eka line ekata ganna */
+  justify-content: space-between; /* logo wamata, menu dakunata */
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 8%;
+  background: #0b2545;
+  color: white;
+  position: sticky;               /* scroll karaddi udama thiyenawa */
+  top: 0;
+}
+
+.logo span { color: #ff9f1c; }
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar a:hover { color: #ff9f1c; }
+
+/* ---------- Hero (loku image) ---------- */
+.hero {
+  height: 85vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80")
+    center / cover;
+  display: flex;
+  flex-direction: column; /* udin yatata */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 { font-size: clamp(32px, 7vw, 64px); }
+.hero p  { font-size: 20px; margin: 15px 0 25px; }
+
+/* ---------- Button ---------- */
+.btn {
+  background: #ff9f1c;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover { background: #e8890c; }
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 60px 8%;
+  text-align: center;
+  scroll-margin-top: 60px;
+}
+
+.title {
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #0b2545;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* phone ekatath hari */
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); } /* mouse ganiyama uda yanawa */
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; /* image eka adi wenne nathuwa fit wenawa */
+  background: #cbd5e1;
+}
+
+.card h3 { margin: 15px 0 8px; }
+
+.price {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff9f1c;
+}
+
+/* ---------- About ---------- */
+.about { background: #e3edf7; }
+
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.box h3 { margin-bottom: 10px; }
+
+/* ---------- Form ---------- */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #0b2545;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
